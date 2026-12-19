@@ -58,7 +58,7 @@ cd project-1
 3. Run the chatbot:
 
 ```bash
-python chatbot.py
+python rule_based_ai_chatbot.py
 ```
 
 ## Example Interaction
@@ -117,18 +117,12 @@ Potential enhancements for future versions include:
 - Storing conversation history.
 - Supporting multilingual conversations.
 
-## License
-
-This project is available under the MIT License. See the `LICENSE` file for details.
 
 ## Author
 
-**Your Name**
+**Md.Abid Hasan Likhon**
 
-Computer Science and Engineering
 
-GitHub: [Your GitHub Profile](https://github.com/your-username)
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
